@@ -1,7 +1,7 @@
 # <product name>
 
-A Loom product repo, created from `tunnel49/loom-template`. Issues labelled `loom:queued` are
-built by Loom's agents; how the factory works: https://github.com/tunnel49/loom
+A Loom product repo, created from `tunnel49/loom-template`. Loom
+builds its Tasks; how the factory works: https://github.com/tunnel49/loom
 
 ## Stack
 Python 3.12, stdlib only unless an issue says otherwise. Code in `app/`, tests in `tests/`.
